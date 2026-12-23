@@ -38,7 +38,7 @@ namespace CurrencyConverterApp1
             cmbFrom.SelectedItem = "USD";
             cmbTo.SelectedItem = "ILS";
 
-            // إذا جايين من المفضلة، اختار الزوج المحدد
+            
             if (FavoritesForm.SelectedFrom != null && FavoritesForm.SelectedTo != null)
             {
                 cmbFrom.SelectedItem = FavoritesForm.SelectedFrom;

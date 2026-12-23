@@ -101,7 +101,6 @@ namespace CurrencyConverterApp1
 
         private void btn_favorites_Click(object sender, EventArgs e)
         {
-            // بدل FavoritesForm حطي اسم فورم المفضلة عندك
             FavoritesForm f = new FavoritesForm();
             f.FormClosed += (s, args) => this.Show();
             f.Show();

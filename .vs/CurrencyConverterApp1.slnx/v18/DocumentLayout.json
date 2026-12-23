@@ -3,8 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|c:\\users\\victus\\source\\repos\\currencyconverterapp1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\currencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:currencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\converterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:converterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -15,48 +51,12 @@
       "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:ratesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\converterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:converterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\currencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:currencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\converterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:converterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:favoritesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:historyform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{407E374F-203E-453A-9D19-1262288B1D97}|CurrencyConverterApp1.csproj|solutionrelative:currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,11 +66,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 13,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 8,
               "Title": "Currency.cs",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\Currency.cs",
               "RelativeDocumentMoniker": "Currency.cs",
@@ -79,24 +79,26 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T15:12:53.414Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 7,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB4AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T15:13:05.041Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "RatesForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\RatesForm.cs",
               "RelativeDocumentMoniker": "RatesForm.cs",
@@ -104,11 +106,12 @@
               "RelativeToolTip": "RatesForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T15:24:33.104Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -116,11 +119,12 @@
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T15:24:04.042Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "MainForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\MainForm.cs",
               "RelativeDocumentMoniker": "MainForm.cs",
@@ -133,16 +137,17 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "RatesForm.cs",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\RatesForm.cs",
               "RelativeDocumentMoniker": "RatesForm.cs",
               "ToolTip": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\RatesForm.cs",
               "RelativeToolTip": "RatesForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOMAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAN0AAAAAAAAAAAAAAEEAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T15:13:42.002Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -152,14 +157,15 @@
               "RelativeDocumentMoniker": "ConverterForm.cs",
               "ToolTip": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\ConverterForm.cs",
               "RelativeToolTip": "ConverterForm.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAApwEkAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAACgAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T17:52:00.177Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "FavoritesForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\FavoritesForm.cs",
               "RelativeDocumentMoniker": "FavoritesForm.cs",
@@ -167,11 +173,12 @@
               "RelativeToolTip": "FavoritesForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T10:43:14.631Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "Currencies.json",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\Currencies.json",
               "RelativeDocumentMoniker": "Currencies.json",
@@ -180,17 +187,18 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-20T11:59:49.772Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\MainForm.cs",
               "RelativeDocumentMoniker": "MainForm.cs",
               "ToolTip": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\MainForm.cs",
               "RelativeToolTip": "MainForm.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFcAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T15:27:01.01Z",
               "IsPinned": true,
@@ -198,7 +206,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "ConverterForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\ConverterForm.cs",
               "RelativeDocumentMoniker": "ConverterForm.cs",
@@ -206,37 +214,40 @@
               "RelativeToolTip": "ConverterForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T17:48:10.741Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
               "Title": "FavoritesForm.cs",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\FavoritesForm.cs",
               "RelativeDocumentMoniker": "FavoritesForm.cs",
               "ToolTip": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\FavoritesForm.cs",
               "RelativeToolTip": "FavoritesForm.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T11:10:40.589Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 1,
               "Title": "HistoryForm.cs",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\HistoryForm.cs",
               "RelativeDocumentMoniker": "HistoryForm.cs",
               "ToolTip": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\HistoryForm.cs",
               "RelativeToolTip": "HistoryForm.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T12:51:49.548Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "HistoryForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\VICTUS\\source\\repos\\CurrencyConverterApp1\\HistoryForm.cs",
               "RelativeDocumentMoniker": "HistoryForm.cs",
@@ -244,7 +255,8 @@
               "RelativeToolTip": "HistoryForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T12:21:21.065Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Bookmark",

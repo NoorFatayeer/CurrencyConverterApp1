@@ -63,7 +63,7 @@ namespace CurrencyConverterApp
 
         private void RatesForm_Load(object sender, EventArgs e)
         {
-            // تحميل تلقائي عند فتح الشاشة
+           
             string dataFolder = Path.Combine(Application.StartupPath, "Data");
             if (Directory.Exists(dataFolder))
             {
