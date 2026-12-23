@@ -1,0 +1,16 @@
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\bin\Debug\CurrencyConverterApp1.exe.config
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\bin\Debug\CurrencyConverterApp1.exe
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\bin\Debug\CurrencyConverterApp1.pdb
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.csproj.AssemblyReference.cache
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.Form1.resources
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.Properties.Resources.resources
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.csproj.GenerateResource.cache
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.exe
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.pdb
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.MainForm.resources
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\bin\Debug\Currencies.json
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp.RatesForm.resources
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.ConverterForm.resources
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.FavoritesForm.resources
+C:\Users\VICTUS\source\repos\CurrencyConverterApp1\obj\Debug\CurrencyConverterApp1.HistoryForm.resources
